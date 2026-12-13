@@ -886,6 +886,7 @@ nimOperator:
 # subsection: nvidia-nim-llama-nemotron-embed-1b-v2
 # NIM Text Embedding (disabled by default; VLM embedding is the default — see nvidia-nim-llama-nemotron-embed-vl-1b-v2 below)
   nvidia-nim-llama-nemotron-embed-1b-v2:
+    # Set model.profiles to restrict the NIMCache to specific profile IDs.
     enabled: false
     replicas: 1
     # -- Annotations applied to NIM pods (propagated via NIMService.spec.podAnnotations).
@@ -931,6 +932,7 @@ nimOperator:
 # subsection: nvidia-nim-llama-nemotron-embed-vl-1b-v2
 # NIM VLM Embedding (default embedding service; aligned with envVars.APP_EMBEDDINGS_SERVERURL)
   nvidia-nim-llama-nemotron-embed-vl-1b-v2:
+    # Set model.profiles to restrict the NIMCache to specific profile IDs.
     enabled: true
     # -- Annotations applied to NIM pods (propagated via NIMService.spec.podAnnotations).
     # See nim-llm.podAnnotations above for a Runai fractional GPU example.
@@ -971,6 +973,7 @@ nimOperator:
 # subsection: text-reranking-nim
 # NIM Text Reranking
   nvidia-nim-llama-nemotron-rerank-1b-v2:
+    # Set model.profiles to restrict the NIMCache to specific profile IDs.
     enabled: true
     replicas: 1
     # -- Annotations applied to NIM pods (propagated via NIMService.spec.podAnnotations).
@@ -1008,6 +1011,7 @@ nimOperator:
 # subsection: nvidia-nim-llama-nemotron-rerank-vl-1b-v2
 # NIM VLM Reranking
   nvidia-nim-llama-nemotron-rerank-vl-1b-v2:
+    # Set model.profiles to restrict the NIMCache to specific profile IDs.
     enabled: false
     replicas: 1
     # -- Annotations applied to NIM pods (propagated via NIMService.spec.podAnnotations).
